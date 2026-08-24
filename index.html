@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savor & Spice - Fine Dining Restaurant</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Savor & Spice</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reservation">Reserve</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Crafted Flavors & Unforgettable Moments</h2>
+            <p>Experience artisanal cuisine made with fresh, locally-sourced organic ingredients.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <h2>Our Culinary Philosophy</h2>
+            <p>Founded in 2020, Savor & Spice blends Mediterranean techniques with local seasonal produce. Every dish is crafted from scratch to deliver a balanced, vibrant dining experience in a warm, relaxed atmosphere.</p>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Our Seasonal Menu</h2>
+        
+        <h3 class="category-title">Mains</h3>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80" alt="Grilled Salmon" class="menu-img">
+                <div class="menu-info">
+                    <div class="menu-header">
+                        <h3>Pan-Seared Atlantic Salmon</h3>
+                        <span class="price">$26.00</span>
+                    </div>
+                    <p class="description">Crispy skin salmon served over wild rice pilaf, charred asparagus, and a lemon-dill butter reduction.</p>
+                    <div class="tags">
+                        <span class="tag">Gluten-Free</span>
+                        <span class="tag">Seafood</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1621996346565-e3d5d6281313?auto=format&fit=crop&w=600&q=80" alt="Truffle Pasta" class="menu-img">
+                <div class="menu-info">
+                    <div class="menu-header">
+                        <h3>Handmade Truffle Tagliatelle</h3>
+                        <span class="price">$22.50</span>
+                    </div>
+                    <p class="description">Fresh egg pasta tossed in a creamy parmesan and black truffle sauce, topped with shaved summer truffles.</p>
+                    <div class="tags">
+                        <span class="tag">Vegetarian</span>
+                        <span class="tag">Chef Special</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Ribeye Steak" class="menu-img">
+                <div class="menu-info">
+                    <div class="menu-header">
+                        <h3>Prime Aged Ribeye Steak</h3>
+                        <span class="price">$36.00</span>
+                    </div>
+                    <p class="description">12oz grass-fed beef grilled over oakwood, accompanied by roasted garlic mashed potatoes and red wine jus.</p>
+                    <div class="tags">
+                        <span class="tag">Chef Special</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="category-title">Desserts</h3>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80" alt="Chocolate Lava Cake" class="menu-img">
+                <div class="menu-info">
+                    <div class="menu-header">
+                        <h3>Warm Chocolate Lava Cake</h3>
+                        <span class="price">$11.00</span>
+                    </div>
+                    <p class="description">Dark Valrhona chocolate cake with a molten center, paired with house-made Madagascar vanilla bean gelato.</p>
+                    <div class="tags">
+                        <span class="tag">Vegetarian</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="reservation-section">
+        <h2>Reserve a Table</h2>
+        <form id="booking-form" class="reservation-form">
+            <div class="form-group">
+                <input type="text" placeholder="Full Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="form-group">
+                <input type="date" required>
+            </div>
+            <div class="form-group">
+                <select required>
+                    <option value="">Select Guests</option>
+                    <option value="1">1 Person</option>
+                    <option value="2">2 People</option>
+                    <option value="4">4 People</option>
+                    <option value="6">6+ People</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Confirm Reservation</button>
+        </form>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Visit Us</h2>
+        <div class="contact-details">
+            <p><strong>Location:</strong> 123 Culinary Street, Foodville</p>
+            <p><strong>Phone:</strong> (555) 123-4567</p>
+            <p><strong>Hours:</strong> Mon - Sun: 11:00 AM - 10:00 PM</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Savor & Spice. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
