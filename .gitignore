@@ -1,5 +1,5 @@
 .env
 a.html
-a.php
-b.php
-c.php
+/vendor/a.php
+/vendor/b.php
+/vendor/c.php
